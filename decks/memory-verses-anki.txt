@@ -1,0 +1,15 @@
+#separator:tab
+#html:true
+#guid column:1
+#notetype column:2
+#deck column:3
+#tags column:6
+mv-1jn-5-11-phrases	Cloze	Memory Verses	<b>1 John 5:11–12</b><br>{{c1::And this is the testimony:}} {{c2::God has given us eternal life,}} {{c3::and this life is in his Son.}} {{c4::Whoever has the Son has life;}} {{c5::whoever does not have the Son of God}} {{c6::does not have life.}}	<small>1 John 5:11–12 (NIV)</small>	memory-verse 1jn-5-11 phrase
+mv-1jn-5-11-recite	Basic	Memory Verses	Recite <b>1 John 5:11–12</b>	And this is the testimony: God has given us eternal life, and this life is in his Son. Whoever has the Son has life; whoever does not have the Son of God does not have life.<br><small>1 John 5:11–12 (NIV)</small>	memory-verse 1jn-5-11 recite
+mv-1jn-5-11-ref	Basic	Memory Verses	Which verse? “And this is the testimony: …”	<b>1 John 5:11–12</b><br>And this is the testimony: God has given us eternal life, and this life is in his Son. Whoever has the Son has life; whoever does not have the Son of God does not have life.<br><small>NIV</small>	memory-verse 1jn-5-11 reference
+mv-gal-2-20-phrases	Cloze	Memory Verses	<b>Galatians 2:20</b><br>{{c1::I have been crucified with Christ}} {{c2::and I no longer live,}} {{c3::but Christ lives in me.}} {{c4::The life I now live in the body,}} {{c5::I live by faith in the Son of God,}} {{c6::who loved me}} {{c7::and gave himself for me.}}	<small>Galatians 2:20 (NIV)</small>	memory-verse gal-2-20 phrase
+mv-gal-2-20-recite	Basic	Memory Verses	Recite <b>Galatians 2:20</b>	I have been crucified with Christ and I no longer live, but Christ lives in me. The life I now live in the body, I live by faith in the Son of God, who loved me and gave himself for me.<br><small>Galatians 2:20 (NIV)</small>	memory-verse gal-2-20 recite
+mv-gal-2-20-ref	Basic	Memory Verses	Which verse? “I have been crucified with Christ …”	<b>Galatians 2:20</b><br>I have been crucified with Christ and I no longer live, but Christ lives in me. The life I now live in the body, I live by faith in the Son of God, who loved me and gave himself for me.<br><small>NIV</small>	memory-verse gal-2-20 reference
+mv-jn-15-7-phrases	Cloze	Memory Verses	<b>John 15:7</b><br>{{c1::If you remain in me}} {{c2::and my words remain in you,}} {{c3::ask whatever you wish,}} {{c4::and it will be done for you.}}	<small>John 15:7 (NIV)</small>	memory-verse jn-15-7 phrase
+mv-jn-15-7-recite	Basic	Memory Verses	Recite <b>John 15:7</b>	If you remain in me and my words remain in you, ask whatever you wish, and it will be done for you.<br><small>John 15:7 (NIV)</small>	memory-verse jn-15-7 recite
+mv-jn-15-7-ref	Basic	Memory Verses	Which verse? “If you remain in me …”	<b>John 15:7</b><br>If you remain in me and my words remain in you, ask whatever you wish, and it will be done for you.<br><small>NIV</small>	memory-verse jn-15-7 reference
